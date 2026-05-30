@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PawJapan | Shiba Inu Worldwide Delivery</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <div class="header-inner">
+      <a href="#hero" class="logo">🐕 PawJapan</a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#how">How It Works</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#contact" class="nav-btn">Contact Us</a>
+        <button id="lang-btn" class="lang-btn" onclick="toggleLang()">日本語</button>
+      </nav>
+      <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#about"        onclick="toggleMenu()">About</a>
+      <a href="#services"     onclick="toggleMenu()">Services</a>
+      <a href="#how"          onclick="toggleMenu()">How It Works</a>
+      <a href="#destinations" onclick="toggleMenu()">Destinations</a>
+      <a href="#contact"      onclick="toggleMenu()">Contact Us</a>
+    </div>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section id="hero" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">🌏 Worldwide Delivery from Japan</p>
+      <h1>Bring Your Dream<br><em>Shiba Inu Home</em></h1>
+      <p class="hero-desc">
+        Safe, reliable, and stress-free international transportation
+        of purebred Shiba Inu puppies from Japan to your doorstep.
+      </p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn">Find Your Puppy →</a>
+        <a href="#how" class="btn-outline">How It Works</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <strong>600+</strong>
+          <span>Successful Deliveries</span>
+        </div>
+        <div class="stat">
+          <strong>800+</strong>
+          <span>Happy Owners</span>
+        </div>
+        <div class="stat">
+          <strong>15+</strong>
+          <span>Countries Served</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== TRUST BADGES ========== -->
+  <section class="trust">
+    <div class="container">
+      <div class="trust-grid">
+        <div class="trust-item">
+          <span>✈️</span>
+          <p>ANA Partnership</p>
+        </div>
+        <div class="trust-item">
+          <span>🏥</span>
+          <p>Veterinarian on Staff</p>
+        </div>
+        <div class="trust-item">
+          <span>📄</span>
+          <p>All Paperwork Handled</p>
+        </div>
+        <div class="trust-item">
+          <span>💉</span>
+          <p>Fully Vaccinated</p>
+        </div>
+        <div class="trust-item">
+          <span>🛡️</span>
+          <p>Safe & Stress-Free</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== ABOUT ========== -->
+  <section id="about" class="about">
+    <div class="container about-inner">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=600&q=80" alt="Shiba Inu puppy">
+        <div class="about-badge">
+          <strong>Since 2010</strong>
+          <span>Trusted by families worldwide</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="section-label">ABOUT US</p>
+        <h2>Japan's Most Trusted Shiba Inu Exporter</h2>
+        <p>We specialize in international transportation of purebred Shiba Inu puppies from Japan. With over a decade of experience and hundreds of successful deliveries, we help families around the world welcome a healthy, happy Shiba Inu into their home.</p>
+        <p>Our team includes full-time veterinarians, dog trainers, and experienced breeding staff — all dedicated to the health and well-being of every puppy in our care.</p>
+        <div class="about-features">
+          <div class="feature">✅ Carefully selected breeders</div>
+          <div class="feature">✅ Exhibition-certified shelters</div>
+          <div class="feature">✅ Full health guarantee</div>
+          <div class="feature">✅ Post-arrival support</div>
+        </div>
+        <a href="#contact" class="btn">Meet Our Puppies</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SERVICES ========== -->
+  <section id="services" class="services">
+    <div class="container">
+      <p class="section-label">OUR SERVICES</p>
+      <h2>Everything Taken Care of For You</h2>
+      <p class="section-desc">From selecting your puppy to delivery at your door — we handle it all.</p>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon">🏠</div>
+          <h3>Carefully Chosen Shelters</h3>
+          <p>All shelters are carefully selected and have exhibited at certified exhibitions.</p>
+        </div>
+        <div class="service-card featured">
+          <div class="service-icon">👨‍⚕️</div>
+          <h3>Expert Veterinary Care</h3>
+          <p>Full-time veterinarians and dog trainers ensure the highest standard of care for every puppy.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💉</div>
+          <h3>Vaccinated for Safety</h3>
+          <p>Every puppy receives at least two rounds of vaccines before departure for maximum safety.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">✈️</div>
+          <h3>Lower Shipping Costs</h3>
+          <p>Our ANA partnership allows us to offer significantly lower shipping fees than competitors.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📄</div>
+          <h3>No Paperwork Required</h3>
+          <p>Our staff handles all necessary documentation. You don't need to worry about a single form.</p>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">📞</div>
+          <h3>Ongoing Support</h3>
+          <p>We provide continuous support before, during, and after your puppy's arrival at home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== HOW IT WORKS ========== -->
+  <section id="how" class="how">
+    <div class="container">
+      <p class="section-label">HOW IT WORKS</p>
+      <h2>Your Journey to a Shiba Inu in 3 Simple Steps</h2>
+      <div class="steps">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div class="step-content">
+            <h3>Choose Your Puppy</h3>
+            <p>Browse our available Shiba Inu puppies and find your perfect match. We'll help you select based on your lifestyle and preferences.</p>
+          </div>
+        </div>
+        <div class="step-divider">→</div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div class="step-content">
+            <h3>We Handle Everything</h3>
+            <p>Our team takes care of all vaccinations, health certificates, export permits, and shipping arrangements with ANA Airlines.</p>
+          </div>
+        </div>
+        <div class="step-divider">→</div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div class="step-content">
+            <h3>Welcome Home!</h3>
+            <p>Your Shiba Inu arrives safely at your local airport. Delivery can be completed in as little as 14 days.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pickup options -->
+      <div class="pickup-options">
+        <p class="section-label" style="text-align:center;">PICKUP OPTIONS</p>
+        <div class="pickup-grid">
+          <div class="pickup-card">
+            <div class="pickup-icon">✈️</div>
+            <h3>Option 1: Air Freight from Japan</h3>
+            <p>We handle all arrangements to safely ship your puppy by air from Japan. Your puppy will be ready to start their new life upon arrival.</p>
+          </div>
+          <div class="pickup-card">
+            <div class="pickup-icon">🇯🇵</div>
+            <h3>Option 2: Visit Japan & Bring Them Home</h3>
+            <p>Come to Japan and personally pick up your puppy! We'll bring your puppy to the airport and guide you through the entire process.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== DESTINATIONS ========== -->
+  <section id="destinations" class="destinations">
+    <div class="container">
+      <p class="section-label">DESTINATIONS</p>
+      <h2>We Ship Worldwide</h2>
+      <p class="section-desc">Successfully delivered to 15+ countries across 5 continents.</p>
+      <div class="dest-grid">
+        <div class="dest-card">
+          <h3>🌏 Asia</h3>
+          <ul>
+            <li>China</li>
+            <li>Hong Kong</li>
+            <li>Philippines</li>
+            <li>Singapore</li>
+            <li>Taiwan</li>
+            <li>Thailand</li>
+          </ul>
+        </div>
+        <div class="dest-card">
+          <h3>🌎 North America</h3>
+          <ul>
+            <li>United States</li>
+            <li>Canada</li>
+            <li>Mexico</li>
+          </ul>
+        </div>
+        <div class="dest-card">
+          <h3>🌍 Europe</h3>
+          <ul>
+            <li>United Kingdom</li>
+            <li>France</li>
+            <li>Germany</li>
+          </ul>
+        </div>
+        <div class="dest-card">
+          <h3>🌏 Others</h3>
+          <ul>
+            <li>Australia</li>
+            <li>New Zealand</li>
+            <li>UAE</li>
+          </ul>
+        </div>
+      </div>
+      <div class="dest-note">
+        <p>⚡ North America & Hong Kong: Delivery in as little as <strong>14 days</strong></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRICING ========== -->
+  <section class="pricing">
+    <div class="container">
+      <p class="section-label">PRICING</p>
+      <h2>Find Your Perfect Puppy</h2>
+      <div class="pricing-card">
+        <div class="pricing-left">
+          <h3>Shiba Inu Puppies</h3>
+          <p class="price-from">Starting from</p>
+          <p class="price">¥300,000</p>
+          <p class="price-note">Price varies based on coat color, age, and pedigree.</p>
+          <p class="price-note">Shipping costs depend on your location.</p>
+          <a href="#contact" class="btn">Get a Quote</a>
+        </div>
+        <div class="pricing-right">
+          <img src="https://images.unsplash.com/photo-1635800513135-0098b3e4943e?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mjh8fHNoaWJhJTIwaW51fGVufDB8fDB8fHww" alt="Shiba Inu" alt="Shiba Inu">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <p class="section-label">CONTACT US</p>
+      <h2>Ready to Find Your Shiba Inu?</h2>
+      <p class="section-desc">Reach out through any of these channels and we'll get back to you as soon as possible.</p>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <span>📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>Minamishinozaki-machi, Edogawa-ku, Tokyo, Japan</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>📧</span>
+            <div>
+              <strong>Email</strong>
+              <p>info@pawjapan.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span>💬</span>
+            <div>
+              <strong>Available on</strong>
+              <div class="social-links">
+                <span class="social-badge">WhatsApp</span>
+                <span class="social-badge">LINE</span>
+                <span class="social-badge">WeChat</span>
+                <span class="social-badge">Instagram</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label>Email *</label>
+            <input type="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label>Country *</label>
+            <input type="text" placeholder="Your country" required>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="4" placeholder="Tell us about your interest in a Shiba Inu..."></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message →</button>
+        </form>
+        <div id="success-msg" style="display:none;" class="success-msg">
+          🐕 Thank you! We'll get back to you within 24 hours.
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-logo">🐕 PawJapan</p>
+        <p>Safe & reliable Shiba Inu delivery worldwide.</p>
+        <p class="footer-address">Edogawa-ku, Tokyo, Japan</p>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#how">How It Works</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <a href="mailto:info@pawjapan.com">info@pawjapan.com</a>
+        <p style="font-size:0.8rem;margin-top:8px;color:#888;">Available on WhatsApp, LINE & WeChat</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 PawJapan. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileNav').classList.toggle('open');
+    }
+    function handleSubmit(event) {
+      event.preventDefault();
+      document.querySelector('.contact-form').style.display = 'none';
+      document.getElementById('success-msg').style.display = 'block';
+    }
+  </script>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
