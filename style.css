@@ -774,15 +774,17 @@ footer {
 
 .lang-btn {
   background: transparent;
-  border: 1px solid #c8956c;
+  border: 1.5px solid #c8956c;
   color: #c8956c;
   padding: 6px 14px;
-  border-radius: 4px;
-  font-size: 0.85rem;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
   cursor: pointer;
   font-family: 'Inter', sans-serif;
   transition: all 0.2s;
-  margin-left: 8px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .lang-btn:hover {
